@@ -1,4 +1,4 @@
-# SmartRecruiters (smartrecruiters)
+# SmartRecruiters
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,227 +66,204 @@
 
 SmartRecruiters is a talent acquisition platform that provides a comprehensive suite of APIs for recruiting, hiring, and workforce management. The platform enables organizations to manage job postings, candidate applications, assessments, interviews, and offers through a unified REST API ecosystem.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/smartrecruiters/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/smartrecruiters/refs/heads/main/apis.yml)
+**Areas:** Human Resources · Recruiting · Talent Acquisition · Applicant Tracking · HR Technology
 
-## Scope
+## SmartRecruiters on APIs.io
 
-- **Type:** Index
-- **Position:** Consumer
-- **Access:** 3rd-Party
+Everything profiled for SmartRecruiters is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/smartrecruiters/](https://apis.io/providers/smartrecruiters/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (10)
 
-- Human Resources
-- Recruiting
-- Talent Acquisition
-- Applicant Tracking
-- HR Technology
+- [SmartRecruiters Application API](https://apis.io/apis/smartrecruiters/application-api/) — The Application API enables integration of the full candidate application including screening questions, and allows new applications to be submitted through…
+- [SmartRecruiters Assessment API](https://apis.io/apis/smartrecruiters/assessment-api/) — The Assessment API allows customers to order assessment services available through the SmartRecruiters Marketplace and allows partners to interface with the…
+- [SmartRecruiters Interview API](https://apis.io/apis/smartrecruiters/interview-api/) — The Interview API provides self-scheduling capabilities and interview template management for streamlining the interview process between recruiters and…
+- [SmartRecruiters Reporting API](https://apis.io/apis/smartrecruiters/reporting-api/) — The Reporting API provides access to custom reports in CSV format, enabling analytics and data export capabilities for HR metrics and recruiting performance.
+- [SmartRecruiters Job Board API](https://apis.io/apis/smartrecruiters/job-board-api/) — The Job Board API enables job board partners to integrate SmartRecruiters job postings directly into their platforms with real-time synchronization.
+- [SmartRecruiters Applications API](https://apis.io/apis/smartrecruiters/smartrecruiters-applications-api/) — The Applications API from SmartRecruiters — 3 operation(s) for applications.
+- [SmartRecruiters Candidates API](https://apis.io/apis/smartrecruiters/smartrecruiters-candidates-api/) — The Candidates API from SmartRecruiters — 6 operation(s) for candidates.
+- [SmartRecruiters Jobs API](https://apis.io/apis/smartrecruiters/smartrecruiters-jobs-api/) — The Jobs API from SmartRecruiters — 5 operation(s) for jobs.
+- [SmartRecruiters Postings API](https://apis.io/apis/smartrecruiters/smartrecruiters-postings-api/) — The Postings API from SmartRecruiters — 2 operation(s) for postings.
+- [SmartRecruiters Teams API](https://apis.io/apis/smartrecruiters/smartrecruiters-teams-api/) — The Teams API from SmartRecruiters — 1 operation(s) for teams.
 
-## Timestamps
+### Published properties
 
-- **Created:** 2025-01-07
-- **Modified:** 2026-05-19
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## APIs
+#### Agentic access (1)
 
-### SmartRecruiters Posting API
+Which operations an agent can call, which act, and which need a human in the loop.
 
-The Posting API enables customers to build fully customizable career sites by providing access to published job postings. It supports searching and filtering postings by keyword, location, department, and custom fields.
+- [Smartrecruiters Agentic Access](https://apis.io/agentic-access/smartrecruiters/smartrecruiters-agentic-access/)
 
-- **Human URL:** [https://developers.smartrecruiters.com/docs/posting-api](https://developers.smartrecruiters.com/docs/posting-api)
-- **Base URL:** `https://api.smartrecruiters.com`
+#### JSON Schema (28)
 
-#### Tags
+The data models the API reads and writes.
 
-- Jobs
-- Postings
-- Career Sites
+- [Answer](https://apis.io/schemas/smartrecruiters/smartrecruiters-answer/)
+- [Application](https://apis.io/schemas/smartrecruiters/smartrecruiters-application/)
+- [ApplicationResult](https://apis.io/schemas/smartrecruiters/smartrecruiters-applicationresult/)
+- [ApplicationStatus](https://apis.io/schemas/smartrecruiters/smartrecruiters-applicationstatus/)
+- [ApplicationSubmission](https://apis.io/schemas/smartrecruiters/smartrecruiters-applicationsubmission/)
+- [SmartRecruiters Candidate](https://apis.io/schemas/smartrecruiters/smartrecruiters-candidate/)
+- [CandidateCreate](https://apis.io/schemas/smartrecruiters/smartrecruiters-candidatecreate/)
+- [CandidateListResult](https://apis.io/schemas/smartrecruiters/smartrecruiters-candidatelistresult/)
+- [CandidateUpdate](https://apis.io/schemas/smartrecruiters/smartrecruiters-candidateupdate/)
+- [CompanySummary](https://apis.io/schemas/smartrecruiters/smartrecruiters-companysummary/)
+- [Department](https://apis.io/schemas/smartrecruiters/smartrecruiters-department/)
+- [Document](https://apis.io/schemas/smartrecruiters/smartrecruiters-document/)
+- [EmploymentType](https://apis.io/schemas/smartrecruiters/smartrecruiters-employmenttype/)
+- [ExperienceLevel](https://apis.io/schemas/smartrecruiters/smartrecruiters-experiencelevel/)
+- [Function](https://apis.io/schemas/smartrecruiters/smartrecruiters-function/)
+- [Industry](https://apis.io/schemas/smartrecruiters/smartrecruiters-industry/)
+- [SmartRecruiters Job](https://apis.io/schemas/smartrecruiters/smartrecruiters-job/)
+- [JobCreate](https://apis.io/schemas/smartrecruiters/smartrecruiters-jobcreate/)
+- [JobListResult](https://apis.io/schemas/smartrecruiters/smartrecruiters-joblistresult/)
+- [JobUpdate](https://apis.io/schemas/smartrecruiters/smartrecruiters-jobupdate/)
+- [Location](https://apis.io/schemas/smartrecruiters/smartrecruiters-location/)
+- [Message](https://apis.io/schemas/smartrecruiters/smartrecruiters-message/)
+- [Posting](https://apis.io/schemas/smartrecruiters/smartrecruiters-posting/)
+- [PostingDetails](https://apis.io/schemas/smartrecruiters/smartrecruiters-postingdetails/)
+- [PostingListResult](https://apis.io/schemas/smartrecruiters/smartrecruiters-postinglistresult/)
+- …and 3 more published on APIs.io
 
-#### Properties
+#### JSON Structure (2)
 
-- [Documentation](https://developers.smartrecruiters.com/docs/posting-api)
-- [OpenAPI](https://raw.githubusercontent.com/api-evangelist/smartrecruiters/refs/heads/main/openapi/smartrecruiters-posting-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/smartrecruiters-candidates.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/smartrecruiters-candidates.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/smartrecruiters-jobs.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/smartrecruiters-jobs.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/smartrecruiters-posting.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/smartrecruiters-posting.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+Data models expressed in JSON Structure.
 
-### SmartRecruiters Job API
+- [Smartrecruiters Job Structure](https://apis.io/json-structure/smartrecruiters/smartrecruiters-job-structure/)
+- [Smartrecruiters Structure](https://apis.io/json-structure/smartrecruiters/smartrecruiters-structure/)
 
-The Job API enables customers to extract and import jobs data, supporting full job lifecycle management including creation, updates, and status management.
+#### JSON-LD (1)
 
-- **Human URL:** [https://developers.smartrecruiters.com/docs/api-reference](https://developers.smartrecruiters.com/docs/api-reference)
-- **Base URL:** `https://api.smartrecruiters.com`
+Linked-data contexts for the provider's vocabulary.
 
-#### Tags
+- [Smartrecruiters Context](https://apis.io/jsonld/smartrecruiters/smartrecruiters-context/)
 
-- Jobs
-- Hiring
+#### Vocabulary (1)
 
-#### Properties
+The provider's domain terms, defined.
 
-- [Documentation](https://developers.smartrecruiters.com/docs/api-reference)
-- [OpenAPI](https://raw.githubusercontent.com/api-evangelist/smartrecruiters/refs/heads/main/openapi/smartrecruiters-jobs-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/smartrecruiters-candidates.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/smartrecruiters-candidates.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/smartrecruiters-jobs.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/smartrecruiters-jobs.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/smartrecruiters-posting.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/smartrecruiters-posting.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [SmartRecruiters Vocabulary](https://apis.io/vocabularies/smartrecruiters/smartrecruiters-vocabulary/)
 
-### SmartRecruiters Candidate API
+#### Examples (2)
 
-The Candidate API enables customers to import, export, read, and update candidate data. Supports full candidate profile management, application tracking, and status updates.
+Example requests and responses.
 
-- **Human URL:** [https://developers.smartrecruiters.com/docs/api-reference](https://developers.smartrecruiters.com/docs/api-reference)
-- **Base URL:** `https://api.smartrecruiters.com`
+- [Smartrecruiters List Postings Example](https://apis.io/examples/smartrecruiters/smartrecruiters-list-postings-example/)
+- [Smartrecruiters Submit Application Example](https://apis.io/examples/smartrecruiters/smartrecruiters-submit-application-example/)
 
-#### Tags
+#### Collections (10)
 
-- Candidates
-- Applicants
-- Talent
+Postman and Open Collection request collections.
 
-#### Properties
+- [SmartRecruiters Candidate Applications API](https://apis.io/collections/smartrecruiters/open-smartrecruiters-applications-api/)
+- [SmartRecruiters Candidate API](https://apis.io/collections/smartrecruiters/open-smartrecruiters-candidates/)
+- [SmartRecruiters Candidate Applications Candidates API](https://apis.io/collections/smartrecruiters/open-smartrecruiters-candidates-api/)
+- [SmartRecruiters Candidate Applications Documents API](https://apis.io/collections/smartrecruiters/open-smartrecruiters-documents-api/)
+- [SmartRecruiters Job API](https://apis.io/collections/smartrecruiters/open-smartrecruiters-jobs/)
+- [SmartRecruiters Candidate Applications Jobs API](https://apis.io/collections/smartrecruiters/open-smartrecruiters-jobs-api/)
+- [SmartRecruiters Candidate Applications Messages API](https://apis.io/collections/smartrecruiters/open-smartrecruiters-messages-api/)
+- [SmartRecruiters Posting API](https://apis.io/collections/smartrecruiters/open-smartrecruiters-posting/)
+- [SmartRecruiters Candidate Applications Postings API](https://apis.io/collections/smartrecruiters/open-smartrecruiters-postings-api/)
+- [SmartRecruiters Candidate Applications Teams API](https://apis.io/collections/smartrecruiters/open-smartrecruiters-teams-api/)
 
-- [Documentation](https://developers.smartrecruiters.com/docs/api-reference)
-- [OpenAPI](https://raw.githubusercontent.com/api-evangelist/smartrecruiters/refs/heads/main/openapi/smartrecruiters-candidates-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/smartrecruiters-candidates.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/smartrecruiters-candidates.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/smartrecruiters-jobs.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/smartrecruiters-jobs.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/smartrecruiters-posting.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/smartrecruiters-posting.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+#### Governance rules (2)
 
-### SmartRecruiters Application API
+Spectral rulesets for the provider's contracts.
 
-The Application API enables integration of the full candidate application including screening questions, and allows new applications to be submitted through partner systems and career sites.
+- [SmartRecruiters — jsonschema rules](https://apis.io/rules/smartrecruiters/smartrecruiters-jsonschema-spectral-rules/)
+- [SmartRecruiters API Rules](https://apis.io/rules/smartrecruiters/smartrecruiters-rules/)
 
-- **Human URL:** [https://developers.smartrecruiters.com/docs/application-api-1](https://developers.smartrecruiters.com/docs/application-api-1)
-- **Base URL:** `https://api.smartrecruiters.com`
+#### Security (3)
 
-#### Tags
+Authentication, trust centre, and vulnerability disclosure.
 
-- Applications
-- Candidates
-- Screening
+- [Smartrecruiters Authentication](https://apis.io/security/smartrecruiters/smartrecruiters-authentication/)
+- [Smartrecruiters Domain Security](https://apis.io/security/smartrecruiters/smartrecruiters-domain-security/)
+- [Smartrecruiters Trust Center](https://apis.io/security/smartrecruiters/smartrecruiters-trust-center/)
 
-#### Properties
+#### OAuth scopes (1)
 
-- [Documentation](https://developers.smartrecruiters.com/docs/application-api-1)
-- [Postman Collection](collections/smartrecruiters-candidates.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/smartrecruiters-candidates.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/smartrecruiters-jobs.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/smartrecruiters-jobs.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/smartrecruiters-posting.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/smartrecruiters-posting.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+The permissions the API asks for.
 
-### SmartRecruiters Assessment API
+- [Smartrecruiters Scopes](https://apis.io/scopes/smartrecruiters/smartrecruiters-scopes/)
 
-The Assessment API allows customers to order assessment services available through the SmartRecruiters Marketplace and allows partners to interface with the marketplace to provide and manage assessment services.
+#### Plans and pricing (1)
 
-- **Human URL:** [https://developers.smartrecruiters.com/docs/partners-assessment-api](https://developers.smartrecruiters.com/docs/partners-assessment-api)
-- **Base URL:** `https://api.smartrecruiters.com`
+Published plans, tiers and prices.
 
-#### Tags
+- [Smartrecruiters Plans Pricing](https://apis.io/plans/smartrecruiters/smartrecruiters-plans-pricing/)
 
-- Assessments
-- Marketplace
-- Partners
+#### Rate limits (1)
 
-#### Properties
+Published request limits.
 
-- [Documentation](https://developers.smartrecruiters.com/docs/partners-assessment-api)
-- [Postman Collection](collections/smartrecruiters-candidates.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/smartrecruiters-candidates.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/smartrecruiters-jobs.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/smartrecruiters-jobs.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/smartrecruiters-posting.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/smartrecruiters-posting.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [Smartrecruiters Rate Limits](https://apis.io/rate-limits/smartrecruiters/smartrecruiters-rate-limits/)
 
-### SmartRecruiters Interview API
+#### FinOps (1)
 
-The Interview API provides self-scheduling capabilities and interview template management for streamlining the interview process between recruiters and candidates.
+What the API costs to run, by operation.
 
-- **Human URL:** [https://developers.smartrecruiters.com/docs/api-reference](https://developers.smartrecruiters.com/docs/api-reference)
-- **Base URL:** `https://api.smartrecruiters.com`
+- [Smartrecruiters Finops](https://apis.io/finops/smartrecruiters/smartrecruiters-finops/)
 
-#### Tags
+## Where to find this API
 
-- Interviews
-- Scheduling
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-#### Properties
-
-- [Documentation](https://developers.smartrecruiters.com/docs/api-reference)
-- [Postman Collection](collections/smartrecruiters-candidates.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/smartrecruiters-candidates.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/smartrecruiters-jobs.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/smartrecruiters-jobs.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/smartrecruiters-posting.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/smartrecruiters-posting.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### SmartRecruiters Reporting API
-
-The Reporting API provides access to custom reports in CSV format, enabling analytics and data export capabilities for HR metrics and recruiting performance.
-
-- **Human URL:** [https://developers.smartrecruiters.com/docs/api-reference](https://developers.smartrecruiters.com/docs/api-reference)
-- **Base URL:** `https://api.smartrecruiters.com`
-
-#### Tags
-
-- Reporting
-- Analytics
-- Data Export
-
-#### Properties
-
-- [Documentation](https://developers.smartrecruiters.com/docs/api-reference)
-- [Postman Collection](collections/smartrecruiters-candidates.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/smartrecruiters-candidates.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/smartrecruiters-jobs.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/smartrecruiters-jobs.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/smartrecruiters-posting.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/smartrecruiters-posting.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### SmartRecruiters Job Board API
-
-The Job Board API enables job board partners to integrate SmartRecruiters job postings directly into their platforms with real-time synchronization.
-
-- **Human URL:** [https://developers.smartrecruiters.com/docs/partners-job-board-api](https://developers.smartrecruiters.com/docs/partners-job-board-api)
-- **Base URL:** `https://api.smartrecruiters.com`
-
-#### Tags
-
-- Job Boards
-- Partners
-- Jobs
-
-#### Properties
-
-- [Documentation](https://developers.smartrecruiters.com/docs/partners-job-board-api)
-- [Postman Collection](collections/smartrecruiters-candidates.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/smartrecruiters-candidates.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/smartrecruiters-jobs.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/smartrecruiters-jobs.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/smartrecruiters-posting.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/smartrecruiters-posting.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-## Common Properties
-
-- [LinkedIn](https://www.linkedin.com/company/smartrecruiters)
 - [Website](https://www.smartrecruiters.com/)
-- [Developer  Portal](https://developers.smartrecruiters.com/)
 - [Documentation](https://developers.smartrecruiters.com/docs/the-smartrecruiters-platform)
-- [Authentication](https://developers.smartrecruiters.com/docs/authentication)
-- [GitHub Organization](https://github.com/smartrecruiters)
 - [Blog](https://www.smartrecruiters.com/blog/)
-- [Marketplace](https://www.smartrecruiters.com/marketplace/)
-- [L L Ms Txt](https://developers.smartrecruiters.com/llms.txt)
+- [GitHub](https://github.com/smartrecruiters)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 33.1** — thin · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 78.6 |
+| Contract quality | 57.1 |
+| Contract governance | 13.6 |
+| Operational transparency | 10.5 |
+| Developer ergonomics | 17.9 |
+| Access clarity | 15.8 |
+
+**Agent readiness 20.1** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | documented (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 31.4** — Employment & Payroll
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/smartrecruiters/](https://apis.io/providers/smartrecruiters/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for SmartRecruiters: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/smartrecruiters/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
