@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-SmartRecruiters is a talent acquisition platform that provides a comprehensive suite of APIs for recruiting, hiring, and workforce management. The platform enables organizations to manage job postings, candidate applications, assessments, interviews, and offers through a unified REST API ecosystem.
+SmartRecruiters is a talent acquisition platform that provides a comprehensive suite of APIs for recruiting, hiring, and workforce management. The platform enables organizations to manage job postings, candidate applications, assessments, interviews, and offers through a unified REST API ecosystem. It connects companies with candidates at scale, offering tools for job posting, candidate tracking, interview scheduling, assessments, reporting, and integration with partner job boards, all accessible via a robust set of RESTful endpoints.
 
 **Areas:** Human Resources · Recruiting · Talent Acquisition · Applicant Tracking · HR Technology
 
@@ -80,10 +80,10 @@ Everything profiled for SmartRecruiters is published on APIs.io rather than in t
 - [SmartRecruiters Reporting API](https://apis.io/apis/smartrecruiters/reporting-api/) — The Reporting API provides access to custom reports in CSV format, enabling analytics and data export capabilities for HR metrics and recruiting performance.
 - [SmartRecruiters Job Board API](https://apis.io/apis/smartrecruiters/job-board-api/) — The Job Board API enables job board partners to integrate SmartRecruiters job postings directly into their platforms with real-time synchronization.
 - [SmartRecruiters Applications API](https://apis.io/apis/smartrecruiters/smartrecruiters-applications-api/) — The Applications API from SmartRecruiters — 3 operation(s) for applications.
-- [SmartRecruiters Candidates API](https://apis.io/apis/smartrecruiters/smartrecruiters-candidates-api/) — The Candidates API from SmartRecruiters — 6 operation(s) for candidates.
 - [SmartRecruiters Jobs API](https://apis.io/apis/smartrecruiters/smartrecruiters-jobs-api/) — The Jobs API from SmartRecruiters — 5 operation(s) for jobs.
 - [SmartRecruiters Postings API](https://apis.io/apis/smartrecruiters/smartrecruiters-postings-api/) — The Postings API from SmartRecruiters — 2 operation(s) for postings.
 - [SmartRecruiters Teams API](https://apis.io/apis/smartrecruiters/smartrecruiters-teams-api/) — The Teams API from SmartRecruiters — 1 operation(s) for teams.
+- [SmartRecruiters Candidates API](https://apis.io/apis/smartrecruiters/smartrecruiters-candidates-api/) — The Candidates API from SmartRecruiters, for candidates.
 
 ### Published properties
 
@@ -93,18 +93,25 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Smartrecruiters Agentic Access](https://apis.io/agentic-access/smartrecruiters/smartrecruiters-agentic-access/)
+- [SmartRecruiters Agentic Access](https://apis.io/agentic-access/smartrecruiters/smartrecruiters-agentic-access/)
 
-#### JSON Schema (28)
+#### JSON Schema (41)
 
 The data models the API reads and writes.
 
 - [Answer](https://apis.io/schemas/smartrecruiters/smartrecruiters-answer/)
 - [Application](https://apis.io/schemas/smartrecruiters/smartrecruiters-application/)
+- [ApplicationResult](https://apis.io/schemas/smartrecruiters/smartrecruiters-application-result/)
+- [ApplicationStatus](https://apis.io/schemas/smartrecruiters/smartrecruiters-application-status/)
+- [ApplicationSubmission](https://apis.io/schemas/smartrecruiters/smartrecruiters-application-submission/)
 - [ApplicationResult](https://apis.io/schemas/smartrecruiters/smartrecruiters-applicationresult/)
 - [ApplicationStatus](https://apis.io/schemas/smartrecruiters/smartrecruiters-applicationstatus/)
 - [ApplicationSubmission](https://apis.io/schemas/smartrecruiters/smartrecruiters-applicationsubmission/)
 - [SmartRecruiters Candidate](https://apis.io/schemas/smartrecruiters/smartrecruiters-candidate/)
+- [CandidateCreate](https://apis.io/schemas/smartrecruiters/smartrecruiters-candidate-create/)
+- [CandidateListResult](https://apis.io/schemas/smartrecruiters/smartrecruiters-candidate-list-result/)
+- [CandidateListResult_2](https://apis.io/schemas/smartrecruiters/smartrecruiters-candidate-list-result-2/)
+- [CandidateUpdate](https://apis.io/schemas/smartrecruiters/smartrecruiters-candidate-update/)
 - [CandidateCreate](https://apis.io/schemas/smartrecruiters/smartrecruiters-candidatecreate/)
 - [CandidateListResult](https://apis.io/schemas/smartrecruiters/smartrecruiters-candidatelistresult/)
 - [CandidateUpdate](https://apis.io/schemas/smartrecruiters/smartrecruiters-candidateupdate/)
@@ -116,22 +123,15 @@ The data models the API reads and writes.
 - [Function](https://apis.io/schemas/smartrecruiters/smartrecruiters-function/)
 - [Industry](https://apis.io/schemas/smartrecruiters/smartrecruiters-industry/)
 - [SmartRecruiters Job](https://apis.io/schemas/smartrecruiters/smartrecruiters-job/)
-- [JobCreate](https://apis.io/schemas/smartrecruiters/smartrecruiters-jobcreate/)
-- [JobListResult](https://apis.io/schemas/smartrecruiters/smartrecruiters-joblistresult/)
-- [JobUpdate](https://apis.io/schemas/smartrecruiters/smartrecruiters-jobupdate/)
-- [Location](https://apis.io/schemas/smartrecruiters/smartrecruiters-location/)
-- [Message](https://apis.io/schemas/smartrecruiters/smartrecruiters-message/)
-- [Posting](https://apis.io/schemas/smartrecruiters/smartrecruiters-posting/)
-- [PostingDetails](https://apis.io/schemas/smartrecruiters/smartrecruiters-postingdetails/)
-- [PostingListResult](https://apis.io/schemas/smartrecruiters/smartrecruiters-postinglistresult/)
-- …and 3 more published on APIs.io
+- [JobCreate](https://apis.io/schemas/smartrecruiters/smartrecruiters-job-create/)
+- …and 16 more published on APIs.io
 
 #### JSON Structure (2)
 
 Data models expressed in JSON Structure.
 
-- [Smartrecruiters Job Structure](https://apis.io/json-structure/smartrecruiters/smartrecruiters-job-structure/)
-- [Smartrecruiters Structure](https://apis.io/json-structure/smartrecruiters/smartrecruiters-structure/)
+- [SmartRecruiters Job Structure](https://apis.io/json-structure/smartrecruiters/smartrecruiters-job-structure/)
+- [SmartRecruiters Structure](https://apis.io/json-structure/smartrecruiters/smartrecruiters-structure/)
 
 #### JSON-LD (1)
 
@@ -149,8 +149,8 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Smartrecruiters List Postings Example](https://apis.io/examples/smartrecruiters/smartrecruiters-list-postings-example/)
-- [Smartrecruiters Submit Application Example](https://apis.io/examples/smartrecruiters/smartrecruiters-submit-application-example/)
+- [SmartRecruiters List Postings Example](https://apis.io/examples/smartrecruiters/smartrecruiters-list-postings-example/)
+- [SmartRecruiters Submit Application Example](https://apis.io/examples/smartrecruiters/smartrecruiters-submit-application-example/)
 
 #### Collections (10)
 
@@ -178,33 +178,33 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Smartrecruiters Authentication](https://apis.io/security/smartrecruiters/smartrecruiters-authentication/)
-- [Smartrecruiters Domain Security](https://apis.io/security/smartrecruiters/smartrecruiters-domain-security/)
-- [Smartrecruiters Trust Center](https://apis.io/security/smartrecruiters/smartrecruiters-trust-center/)
+- [SmartRecruiters Authentication](https://apis.io/security/smartrecruiters/smartrecruiters-authentication/)
+- [SmartRecruiters Domain Security](https://apis.io/security/smartrecruiters/smartrecruiters-domain-security/)
+- [SmartRecruiters Trust Center](https://apis.io/security/smartrecruiters/smartrecruiters-trust-center/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Smartrecruiters Scopes](https://apis.io/scopes/smartrecruiters/smartrecruiters-scopes/)
+- [SmartRecruiters Scopes](https://apis.io/scopes/smartrecruiters/smartrecruiters-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Smartrecruiters Plans Pricing](https://apis.io/plans/smartrecruiters/smartrecruiters-plans-pricing/)
+- [SmartRecruiters Plans Pricing](https://apis.io/plans/smartrecruiters/smartrecruiters-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Smartrecruiters Rate Limits](https://apis.io/rate-limits/smartrecruiters/smartrecruiters-rate-limits/)
+- [SmartRecruiters Rate Limits](https://apis.io/rate-limits/smartrecruiters/smartrecruiters-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Smartrecruiters Finops](https://apis.io/finops/smartrecruiters/smartrecruiters-finops/)
+- [SmartRecruiters Finops](https://apis.io/finops/smartrecruiters/smartrecruiters-finops/)
 
 ## Where to find this API
 
@@ -212,23 +212,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.smartrecruiters.com/)
 - [Documentation](https://developers.smartrecruiters.com/docs/the-smartrecruiters-platform)
+- [Getting started](https://developers.smartrecruiters.com/docs/partners-getting-started)
+- [Pricing](https://www.smartrecruiters.com/pricing/)
 - [Blog](https://www.smartrecruiters.com/blog/)
+- [Compliance](https://trust.smartrecruiters.com/)
 - [GitHub](https://github.com/smartrecruiters)
+- [Status](https://status.smartrecruiters.com/)
 
 ## API Evangelist rating
 
-**Kin Score 33.1** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 36.9** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 78.6 |
-| Contract quality | 57.1 |
+| Contract quality | 62.2 |
 | Contract governance | 13.6 |
-| Operational transparency | 10.5 |
-| Developer ergonomics | 17.9 |
-| Access clarity | 15.8 |
+| Operational transparency | 11.9 |
+| Developer ergonomics | 33.3 |
+| Access clarity | 17.0 |
 
-**Agent readiness 20.1** — agent-aware
+**Agent readiness 22.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -251,8 +255,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 31.4** — Employment & Payroll
+**Regulatory alignment 25.5** — Employment & Payroll
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/smartrecruiters/](https://apis.io/providers/smartrecruiters/).
 
