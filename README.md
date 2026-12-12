@@ -213,9 +213,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.smartrecruiters.com/)
 - [Documentation](https://developers.smartrecruiters.com/docs/the-smartrecruiters-platform)
 - [Getting started](https://developers.smartrecruiters.com/docs/partners-getting-started)
+- [API reference](https://developers.smartrecruiters.com/reference/apply-api)
 - [Pricing](https://www.smartrecruiters.com/pricing/)
 - [Blog](https://www.smartrecruiters.com/blog/)
 - [Compliance](https://trust.smartrecruiters.com/)
+- [Terms of service](https://developers.smartrecruiters.com/docs/terms)
 - [GitHub](https://github.com/smartrecruiters)
 - [Status](https://status.smartrecruiters.com/)
 
